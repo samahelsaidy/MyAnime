@@ -36,7 +36,7 @@ Add actual screenshots captured from the running application.
 
 ## Demo Video
 
-[Watch the MyAnime Demo](demo/myanime_demo.mp4)
+[Watch MyAnime Demo Video on Google Drive](https://drive.google.com/file/d/1szbwrTyysyb2KwHPh_QmS4c2rChJlUhh/view?usp=drivesdk)
 
 ## Main Features
 
